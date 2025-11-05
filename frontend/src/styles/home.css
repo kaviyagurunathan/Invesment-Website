@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron&display=swap');
+
+.homepage-container {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55); /* Darker blue gradient */
+  min-height: 100vh;
+  color: #eee;
+}
+
+.home-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.text-section {
+  max-width: 500px;
+}
+
+.text-section h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.highlight {
+  color: #f7931a;
+}
+
+.text-section p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #ddd;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  font-weight: 600;
+}
+
+.btn.submit {
+  background-color: #f7931a;
+  color: white;
+}
+
+.btn.try {
+  background-color: transparent;
+  color: #f7931a;
+  border: 2px solid #f7931a;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.image-section img {
+  max-width: 500px;
+  width: 100%;
+  animation: float 3s ease-in-out infinite;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(247, 147, 26, 0.5);
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}

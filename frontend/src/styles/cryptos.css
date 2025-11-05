@@ -1,0 +1,113 @@
+.crypto-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #182877, #3b529f); /* darker blue gradient */
+  border-radius: 15px;
+  color: #fff; /* text color for better contrast */
+}
+
+.crypto-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #e0e0ff; /* lighter text for heading */
+  text-align: center;
+}
+
+.crypto-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.crypto-card {
+  background: rgba(255, 255, 255, 0.1); /* semi-transparent card matching bg */
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  overflow: hidden;
+  position: relative;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease;
+  height: 320px; /* fixed height for uniformity */
+  color: #fff; /* white text for contrast */
+}
+
+.crypto-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+}
+
+/* Crypto Name */
+.crypto-card h3 {
+  margin-top: 0;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #cbdcff; /* pastel blue text */
+  text-align: center;
+  min-height: 56px;
+}
+
+/* Price and Change */
+.crypto-card p {
+  font-size: 1.1rem;
+  color: #d0d4ff; /* lighter text */
+  margin: 8px 0 20px;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Buttons container */
+.crypto-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.buy-btn,
+.sell-btn {
+  flex: 1;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 10px 0;
+  cursor: pointer;
+  color: white;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+.buy-btn {
+  background-color: #3ac569; /* pastel green */
+}
+
+.buy-btn:hover {
+  background-color: #32b85a;
+}
+
+.sell-btn {
+  background-color: #f3616d; /* pastel red */
+}
+
+.sell-btn:hover {
+  background-color: #da505a;
+}
+
+.view-link {
+  margin-top: 15px;
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  color: #aabaff; /* pastel blue */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.view-link:hover {
+  color: #7788ff;
+}
